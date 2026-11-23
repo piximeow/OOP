@@ -1,0 +1,7 @@
+# Lab5: множина об’єктів (клас x1 y1 x2 y2)
+PointShape 60 50 60 50
+LineShape 40 120 220 220
+RectShape 260 40 420 140
+EllipseShape 560 100 650 150
+LineOOShape 60 330 300 270
+CubeShape 380 260 530 380
